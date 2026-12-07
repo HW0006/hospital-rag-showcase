@@ -17,6 +17,8 @@ This page is a summary. The code is in a private repository. **I'm happy to walk
 
 Kid-friendly picture explainer: [The Parrot and the Librarian](https://claude.ai/artifact/E7bNALe4eWr3YsJq31vfGu)
 
+![Right answers out of 54 for each setup](images/results.png)
+
 ## Results
 
 A blind rubric judge compares each answer to a verified key fact. An answer counts only if it's correct **and** invents nothing (no made-up numbers, sections or requirements).

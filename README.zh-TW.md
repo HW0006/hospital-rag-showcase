@@ -17,6 +17,8 @@
 
 給小朋友看的圖解（英文）：[The Parrot and the Librarian](https://claude.ai/artifact/E7bNALe4eWr3YsJq31vfGu)
 
+![六種做法各答對幾題（共 54 題）](images/results.png)
+
 ## 結果
 
 由一個不知道答案來自哪個設定的評分模型，依照查證過的關鍵事實評分。答案必須正確，**而且**沒有編造任何內容（數字、條號或規定），才算答對。
