@@ -47,3 +47,23 @@ A blind rubric judge compares each answer to a verified key fact. An answer coun
 - One fine-tuning recipe. Training *with* documents in the prompt would likely fix the "ignores documents" problem, and is the next experiment.
 - CMS rules are the federal minimum. A real hospital's own protocols (like fall risk) would be added as documents.
 - Not clinical or legal advice.
+
+## Part 2: Chart Question (added 2026-12-16)
+
+*Fake patients only. Not for clinical use.*
+
+A doctor asks one question about one patient, in English or Chinese, and gets a one-time page built only from that patient's chart. Every number on it points back to the record it came from. Doctors don't need AI to click through the chart for them; they need the right data, pulled out and organized around their question.
+
+**Everyday comparison:** like asking a careful librarian to pull just the three pages you need, with a sticky note on each saying which book it came from.
+
+![Chart Question demo: values hidden on this public page](images/chart-question-demo.gif)
+
+▶ [Watch the demo video (43 s)](videos/chart-question-demo.mp4). Exact values are hidden on this public page.
+
+**Result:** it refuses when two patients share a name, never uses a lab entered in error, never borrows another patient's medicine, and says "not in the chart" instead of guessing.
+**Limit:** three made-up patients and keyword matching, not a language model. It describes what the chart says and never diagnoses.
+
+**Where I'm heading:** as a nurse, I've lived the clicking. Next, I want real clinicians to write the questions and test it with me.
+
+---
+© 2026-12-16 Han Yu (Heidi) Wang · Chart Question added 2026-12-16 · Summary page only; code is private.
